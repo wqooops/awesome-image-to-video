@@ -66,6 +66,7 @@ Your experience may vary as pricing and features change over time.
 | 18 | Clipfly Image to Video    | https://www.clipfly.com                                  | Full-featured image to video maker with object motion, background animation, and face effects.              | Free credits, some modes without watermark |
 | 19 | Pixlr AI Video            | https://pixlr.com                                        | Extends the Pixlr editor with AI-powered image to video creation for short clips.                           | Free plan with optional paid tiers         |
 | 20 | Pictory Image to Video    | https://pictory.ai                                       | Image to video feature that builds slideshow-style and animated videos from photos in an online studio.     | Free trial for new users                   |
+| 21 | LobbyClip | https://www.lobbyclip.com/ | Creates short AI duo videos from two photos of friends, couples or pets. | One lifetime 3s 480p Google-login trial; 16:00–10:00 next day Beijing time, capacity permitting. |
 
 > Note  
 > Some URLs above are placeholders. Please open a pull request if you know a better or more official link.
